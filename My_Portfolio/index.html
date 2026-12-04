@@ -1,0 +1,416 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ernesto Villanueva | Portfolio</title>
+    <script>
+(function () {
+    try {
+        var saved = localStorage.getItem("ev-theme");
+        if (saved) {
+            document.documentElement.setAttribute("data-theme", saved);
+        } else if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
+            document.documentElement.setAttribute("data-theme", "dark");
+        }
+    } catch (e) {}
+    document.documentElement.classList.add("js");
+})();
+</script>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">EV<span>.</span></a>
+
+    <nav class="nav" id="nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">☼</button>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+</header>
+
+<main>
+
+<section class="hero">
+    <div class="hero-content">
+        <p class="eyebrow">PORTFOLIO / 2026</p>
+
+        <h1>
+            Building digital<br>
+            experiences that<br>
+            <span class="accent">make a difference.</span>
+        </h1>
+
+        <p class="hero-description">
+            I'm Ernesto Villanueva, a web developer and designer
+            focused on creating clean, functional, and user-friendly
+            digital experiences.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="projects.html" class="btn btn-primary">Explore Projects ↗</a>
+            <a href="contact.html" class="btn btn-outline">Let's Talk</a>
+        </div>
+
+        <div class="hero-meta">
+            <span>Based in Nueva Ecija, Philippines</span>
+            <span class="availability">
+                <span class="status-dot"></span>
+                Open to opportunities
+            </span>
+        </div>
+    </div>
+
+
+<div class="hero-visual">
+
+    <!-- Floating Skill Tags -->
+    <div class="floating-tag tag-one">
+        <span class="tag-icon">✦</span>
+        HTML / CSS / JS
+    </div>
+
+    <div class="floating-tag tag-two">
+        <span class="tag-icon">◈</span>
+        WordPress
+    </div>
+
+    <div class="floating-tag tag-three">
+        <span class="tag-icon">⌘</span>
+        UI / UX Design
+    </div>
+
+    <div class="floating-tag tag-four">
+        <span class="tag-icon">↗</span>
+        Mobile Development
+    </div>
+
+    <!-- Personal ID Card -->
+    <div class="id-card">
+
+        <div class="id-card-header">
+            <span class="id-label">PERSONAL PORTFOLIO</span>
+            <span class="id-number">NO. 001</span>
+        </div>
+
+        <!-- Your Profile Image -->
+        <div class="id-photo">
+            <img src="1X1.jpg" alt="Ernesto Villanueva">
+        </div>
+
+        <!-- Your Information -->
+        <div class="id-information">
+            <p class="id-role">WEB DEVELOPER / DESIGNER</p>
+
+            <h2>Ernesto G<br>Villanueva Jr.</h2>
+
+            <p class="id-description">
+                Creating meaningful digital experiences
+                through design and technology.
+            </p>
+        </div>
+
+        <div class="id-card-footer">
+            <span>PHILIPPINES</span>
+            <span class="id-status">
+                <span class="status-dot"></span>
+                AVAILABLE
+            </span>
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+<section class="section about-section">
+    <div class="section-heading">
+        <p class="eyebrow">01 / ABOUT</p>
+        <h2>A little about<br>what I <span class="accent">do.</span></h2>
+    </div>
+
+    <div class="about-content">
+        <p class="large-text">
+            I enjoy turning ideas into practical digital solutions.
+            My work combines web development, interface design,
+            and problem-solving to create experiences that are
+            simple, useful, and visually engaging.
+        </p>
+
+        <p class="muted">
+            With experience in website development, mobile
+            applications, and customer support, I bring both
+            technical knowledge and a user-focused mindset
+            to every project.
+        </p>
+
+        <a href="contact.html" class="text-link">More about me ↗</a>
+    </div>
+</section>
+
+<section class="section services-section">
+    <div class="section-heading">
+        <p class="eyebrow">02 / WHAT I DO</p>
+        <h2>Skills & <span class="accent">Expertise.</span></h2>
+    </div>
+
+    <div class="services-grid">
+        <article class="service-card">
+            <span class="card-number">01</span>
+            <h3>Web Development</h3>
+            <p>
+                Responsive websites built with clean structure,
+                functional layouts, and user-friendly interfaces.
+            </p>
+            <div class="skill-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+        </article>
+
+        <article class="service-card">
+            <span class="card-number">02</span>
+            <h3>UI & Web Design</h3>
+            <p>
+                Thoughtful layouts, visual hierarchy, and
+                consistent design systems for digital products.
+            </p>
+            <div class="skill-tags">
+                <span>UI Design</span>
+                <span>Elementor</span>
+                <span>Responsive</span>
+            </div>
+        </article>
+
+        <article class="service-card">
+            <span class="card-number">03</span>
+            <h3>Mobile Applications</h3>
+            <p>
+                Mobile application development focused on
+                intuitive navigation and reliable functionality.
+            </p>
+            <div class="skill-tags">
+                <span>Ionic</span>
+                <span>Angular</span>
+                <span>APIs</span>
+            </div>
+        </article>
+
+        <article class="service-card">
+            <span class="card-number">04</span>
+            <h3>Technical Support</h3>
+            <p>
+                Troubleshooting technical issues and providing
+                practical solutions for clients and users.
+            </p>
+            <div class="skill-tags">
+                <span>Helpdesk</span>
+                <span>Debugging</span>
+                <span>Support</span>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="section projects-section">
+    <div class="section-heading">
+        <p class="eyebrow">03 / SELECTED WORK</p>
+        <h2>Projects worth<br><span class="accent">exploring.</span></h2>
+    </div>
+
+
+<div class="projects-grid">
+
+    <!-- PROJECT 01: SHOSHO HOME -->
+    <a href="https://shoshoshome.com/"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="project-card">
+        <div class="project-image project-brown">
+            <span class="project-label">01 / WEBSITE</span>
+            <h3>SHOSHO</h3>
+            <p>Boutique Residential Living</p>
+            <span class="project-arrow">↗</span>
+        </div>
+        <div class="project-info">
+            <h3>ShoSho Home</h3>
+            <span>Website Content &amp; Design</span>
+        </div>
+    </a>
+
+    <!-- PROJECT 02: SPRING ARBOR -->
+    <a href="https://springarborbowlinggreen.com/"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="project-card">
+        <div class="project-image project-spring">
+            <span class="project-label">02 / WEBSITE</span>
+            <h3>Spring Arbor</h3>
+            <p>Senior Living Community</p>
+            <span class="project-arrow">↗</span>
+        </div>
+        <div class="project-info">
+            <h3>Spring Arbor</h3>
+            <span>Website Content &amp; Design</span>
+        </div>
+    </a>
+
+    <!-- PROJECT 03: HEATHER HILLS -->
+    <a href="https://heatherhills.com/"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="project-card">
+        <div class="project-image project-heather">
+            <span class="project-label">03 / WEBSITE</span>
+            <h3>Heather Hills</h3>
+            <p>Retirement Community</p>
+            <span class="project-arrow">↗</span>
+        </div>
+        <div class="project-info">
+            <h3>Heather Hills</h3>
+            <span>Website Development</span>
+        </div>
+    </a>
+
+    <!-- PROJECT 04: HERITAGE MANOR -->
+    <a href="https://heritagemanoraz.com/"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="project-card">
+        <div class="project-image project-heritage">
+            <span class="project-label">04 / WEBSITE</span>
+            <h3>Heritage Manor</h3>
+            <p>Assisted Living Residence</p>
+            <span class="project-arrow">↗</span>
+        </div>
+        <div class="project-info">
+            <h3>Heritage Manor</h3>
+            <span>Website Design</span>
+        </div>
+    </a>
+
+    <!-- PROJECT 05: PLATINUM CARE HOMES -->
+    <a href="https://platinumcarehomes.org/"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="project-card">
+        <div class="project-image project-platinum">
+            <span class="project-label">05 / WEBSITE</span>
+            <h3>Platinum Care</h3>
+            <p>Residential Care Homes</p>
+            <span class="project-arrow">↗</span>
+        </div>
+        <div class="project-info">
+            <h3>Platinum Care Homes</h3>
+            <span>Website Development</span>
+        </div>
+    </a>
+
+</div>
+
+
+    <a href="projects.html" class="text-link">View all projects ↗</a>
+</section>
+
+<section class="section experience-section">
+    <div class="section-heading">
+        <p class="eyebrow">04 / EXPERIENCE</p>
+        <h2>Where I've<br><span class="accent">been.</span></h2>
+    </div>
+
+    <div class="experience-list">
+        <article class="experience-item">
+            <div class="experience-date">2025 — 2026</div>
+            <div>
+                <h3>Web Developer / Designer / Customer Helpdesk</h3>
+                <p>Freelance · Remote</p>
+                <span>
+                    Website development, client support,
+                    performance optimization, and responsive design.
+                </span>
+            </div>
+        </article>
+
+        <article class="experience-item">
+            <div class="experience-date">2024</div>
+            <div>
+                <h3>Mobile App Developer</h3>
+                <p>Freelance · Remote</p>
+                <span>
+                    Mobile application development, testing,
+                    debugging, and API integration.
+                </span>
+            </div>
+        </article>
+
+        <article class="experience-item">
+            <div class="experience-date">2026</div>
+            <div>
+                <h3>On-the-Job Training</h3>
+                <p>Department of Agrarian Reform</p>
+                <span>
+                    Survey Office · Technical learning and
+                    professional workplace experience.
+                </span>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="section education-section">
+    <div class="section-heading">
+        <p class="eyebrow">05 / EDUCATION</p>
+        <h2>Learning never<br><span class="accent">stops.</span></h2>
+    </div>
+
+    <div class="education-card">
+        <div>
+            <h3>BS Information Technology</h3>
+            <p>Nueva Ecija University of Science and Technology</p>
+            <span>Specialization: Networking</span>
+        </div>
+        <span class="education-year">2022 — 2026</span>
+    </div>
+
+    <div class="education-card">
+        <div>
+            <h3>Senior High School</h3>
+            <p>Holy Family Academy</p>
+        </div>
+        <span class="education-year">2020 — 2022</span>
+    </div>
+
+    <div class="certificates">
+        <h3>Certifications</h3>
+        <p>Information Technology Specialist — Certiport 2025</p>
+        <p>Job Ready: Employability Skills — Wadhwani Foundation</p>
+        <p>On-the-Job Training Completion Certificate</p>
+    </div>
+</section>
+
+<section class="cta-section">
+    <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
+    <h2>Let's create something<br><span class="accent">meaningful.</span></h2>
+    <a href="contact.html" class="btn btn-primary">Get in Touch ↗</a>
+</section>
+
+</main>
+
+<footer class="footer">
+    <a href="index.html" class="logo">EV<span>.</span></a>
+    <p>Designed & developed by Ernesto Villanueva.</p>
+    <span>© 2026 All Rights Reserved.</span>
+</footer>
+
+</body>
+</html>
